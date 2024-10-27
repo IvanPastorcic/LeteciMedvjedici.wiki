@@ -1,3 +1,9 @@
+
+
+<!-- 3. -->
+<details> 
+<summary> UC3 Prijava prirodne nepogode </summary>
+
 | Element | Opis |
 | :--- | :--- |
 | Redni broj | UC3 |
@@ -12,3 +18,6 @@
 | Parelelne aktivnosti | / |
 | Opis mogućih odstupanja (greške u sustavu) | 5. Podaci se pogrešno spremaju u bazu <br> 6.a) Korisniku se dostavlja pogrešan ID prijave <br> 6.b) Korisniku se dostavlja pogrešan status prijave |
 | Završetak scenarija | Prijava je zabilježena u bazi podataka i korisniku je omogućeno praćenje statusa prijave |
+
+
+</details>
