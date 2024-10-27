@@ -1,24 +1,3 @@
-<!-- 2. -->
-<details>
-<summary> UC2 Login i registracija </summary>
-
-| Element | Opis |
-| :--- | :--- |
-| Redni broj | UC2 |
-| Namjena | Omogućavanje prijave korisniku |
-| Naziv | Login i registracija |
-| Opis | Korisnik se prijavljuje u aplikaciju |
-| Glavni aktor | Web-aplikacija |
-| Sudionik | Korisnik |
-| Preduvjeti | Korisnik ima pristup internetu |
-| Početna situacija | / |
-| Opis osnovnog tijeka | 1. Korisnik ulazi u sučelje za login <br> 2. Ako želi napraviti novi račun, bira opciju "Registriraj se." <br> 3. Korisnik unosi podatke koji se onda autentificiraju (provjera jedinstvenosti u bazi za registraciju ili provjera postojanja za login) | 
-| Parelelne aktivnosti | / |
-| Opis mogućih odstupanja (greške u sustavu) | / |
-| Završetak scenarija | Korisnik je prijavljen u sustav |
-<!-- slike -->
-
-</details>
 
 
 <!-- 3. -->
@@ -40,9 +19,10 @@
 | Opis mogućih odstupanja (greške u sustavu) | 5. Podaci se pogrešno spremaju u bazu <br> 6.a) Korisniku se dostavlja pogrešan ID prijave <br> 6.b) Korisniku se dostavlja pogrešan status prijave |
 | Završetak scenarija | Prijava je zabilježena u bazi podataka i korisniku je omogućeno praćenje statusa prijave |
 
-![image](https://github.com/user-attachments/assets/f77c2fcb-178c-41b7-9520-d26ce9882eb8)
+![image](https://github.com/user-attachments/assets/cff4b28f-5488-49e9-8685-a9fbd587e2b0)
 <br>
-![image](https://github.com/user-attachments/assets/d32bf030-4b01-44de-a8d3-596905d9f8d0)
+![image](https://github.com/user-attachments/assets/eec8457e-6bda-4ab3-bc72-31c2a823c8e5)
+
 
 
 
@@ -66,9 +46,12 @@
 | Opis mogućih odstupanja (greške u sustavu) | 5. podaci nisu dobro spremljeni u bazi <br>6. pogreška kod dohvaćanja statusa prijave iz baze podataka |
 | Završetak scenarija | Zatražena pomoć spremljena je u bazu. Korisnik može pratiti status prijave |
 <!-- slike -->
-![image](https://github.com/user-attachments/assets/4cd87b20-dd6e-448e-92e0-9e771b579ab5)
+![image](https://github.com/user-attachments/assets/368d7ba3-4100-4ce0-b4e2-92b39380728c)
+
 <br>
-![image](https://github.com/user-attachments/assets/1b06e868-5ef8-4fa8-b5bd-6ea5e89ee9e3)
+![image](https://github.com/user-attachments/assets/b5e42115-6487-4b5c-a448-7e9554f87c9b)
+
+
 
 
 </details>
