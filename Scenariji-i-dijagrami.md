@@ -67,35 +67,37 @@
 | Završetak scenarija | Korisnik vidi najnoviji status nepogode koju je prijavio |
 <!-- slike -->
 
-<img width="485" alt="StatusPrijavePNG" src="https://github.com/user-attachments/assets/c2bfeb0c-81b4-4b5d-a9d8-4cf1efb7c97e">
-<img width="367" alt="StatusPrijave2PNG" src="https://github.com/user-attachments/assets/e6930284-8819-4380-a06e-ef68e9892ffd">
+![image](https://github.com/user-attachments/assets/c2bfeb0c-81b4-4b5d-a9d8-4cf1efb7c97e)
+![image](https://github.com/user-attachments/assets/e6930284-8819-4380-a06e-ef68e9892ffd)
 
 </details> 
 
-<!-- 6 -->
+<!-- 6. -->
 <details>
-<summary> UC6 Promjena statusa prijavljene nepogode </summary>
+<summary> UC6 Pristup informacijama za građane </summary>
 
 | Element | Opis |
 | :--- | :--- |
-| Redni broj | UC5 |
-| Namjena | Mijenjanje statusa prijavljenih nepogoda |
-| Naziv | Promjena statusa prijave |
-| Opis | Administrator ima mogućnost promjenit status određene prijave|
-| Glavni aktor | Web-aplikacija|
-| Sudionik | Administrator|
-| Preduvjeti | Pristup internetu|
-| Početna Situacija | Korisnik je prijavio novu prirodnu nepogodu|
-| Opis osnovnog tijeka | Administrator uzima podatke iz baze podataka o prirodnoj nepogodi koja je označena kao da treba provjeru. Provjerava ispravnost danih podataka te na temelju toga prihvaća ili odbija prijavu. Status prijave se ažurira u bazi podataka.|
+| Redni broj | UC6 |
+| Namjena | Omogućiti pristup informacijama |
+| Naziv | Pristup informacijama za građane |
+| Opis | Aplikacija građanima omogućuje pristup važnim informacijama |
+| Glavni aktor | Web-aplikacija |
+| Sudionik | Korisnik |
+| Preduvjeti | / |
+| Početna Situacija | Korisnik je u aplikaciji |
+| Opis osnovnog tijeka | 1. Korisnik odabire izbornik “Informacije” <br> 2. Korisnik bira kategoriju koja ga zanima od ponuđenih (sigurnosne mjere, skloništa i resursi u blizini) 2.1. Ako korisnik odabere lokacije skloništa ili resursa, aplikacija pristupa lokaciji korisnika, te iz baze podataka pristupa informacijama ovisno o regiji (grad/županija) |
 | Parelelne aktivnosti | / |
-| Opis mogućih odstupanja (greške u sustavu) | Podatci nisu dobro spremljeni i/ili dohvaćeni u bazi podataka|
-| Završetak scenarija |Ažuriran status nepogode koju je korisnik prijavio u aplikaciji|
+| Opis mogućih odstupanja (greške u sustavu) | 2.1 problemi pristupa lokaciji |
+| Završetak scenarija | Korisnik dobija informacije |
 <!-- slike -->
-<img width="366" alt="AdminPNG" src="https://github.com/user-attachments/assets/69815447-b666-4e96-8ca1-ec6c990b5e0f">
-<img width="379" alt="Admin2PNG" src="https://github.com/user-attachments/assets/f254afe7-8076-466d-90c6-5f342e363781">
+![image](https://github.com/user-attachments/assets/741087a3-0b2b-4df3-aadc-1af95800c125)
+![image](https://github.com/user-attachments/assets/2d4288e0-2155-4340-acef-bf5d9b6dcd2f)
 
-</details> 
+</details>
 
+
+<!-- 9 -->
 <details>
 <summary> UC9 Prijava potreba građana </summary>
 
@@ -117,9 +119,35 @@
 ![image](https://github.com/user-attachments/assets/368d7ba3-4100-4ce0-b4e2-92b39380728c)
 <br>
 ![image](https://github.com/user-attachments/assets/b4225f7f-b85f-4193-afcb-615f2946362d)
-
-
-
-
-
 </details>
+
+<!-- 16 -->
+<details>
+<summary> UC16 Promjena statusa prijavljene nepogode </summary>
+
+| Element | Opis |
+| :--- | :--- |
+| Redni broj | UC16 |
+| Namjena | Mijenjanje statusa prijavljenih nepogoda |
+| Naziv | Promjena statusa prijave |
+| Opis | Administrator ima mogućnost promjenit status određene prijave|
+| Glavni aktor | Web-aplikacija|
+| Sudionik | Administrator|
+| Preduvjeti | Pristup internetu|
+| Početna Situacija | Korisnik je prijavio novu prirodnu nepogodu|
+| Opis osnovnog tijeka | Administrator uzima podatke iz baze podataka o prirodnoj nepogodi koja je označena kao da treba provjeru. Provjerava ispravnost danih podataka te na temelju toga prihvaća ili odbija prijavu. Status prijave se ažurira u bazi podataka.|
+| Parelelne aktivnosti | / |
+| Opis mogućih odstupanja (greške u sustavu) | Podatci nisu dobro spremljeni i/ili dohvaćeni u bazi podataka|
+| Završetak scenarija |Ažuriran status nepogode koju je korisnik prijavio u aplikaciji|
+<!-- slike -->
+![image](https://github.com/user-attachments/assets/69815447-b666-4e96-8ca1-ec6c990b5e0f)
+![image](https://github.com/user-attachments/assets/f254afe7-8076-466d-90c6-5f342e363781)
+
+</details> 
+
+
+
+
+
+
+
