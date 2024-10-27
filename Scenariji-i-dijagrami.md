@@ -1,3 +1,24 @@
+<!-- 2. -->
+<details>
+<summary> UC2 Login i registracija </summary>
+
+| Element | Opis |
+| :--- | :--- |
+| Redni broj | UC2 |
+| Namjena | Omogućavanje prijave korisniku |
+| Naziv | Login i registracija |
+| Opis | Korisnik se prijavljuje u aplikaciju |
+| Glavni aktor | Web-aplikacija |
+| Sudionik | Korisnik |
+| Preduvjeti | Korisnik ima pristup internetu |
+| Početna situacija | / |
+| Opis osnovnog tijeka | 1. Korisnik ulazi u sučelje za login <br> 2. Ako želi napraviti novi račun, bira opciju "Registriraj se." <br> 3. Korisnik unosi podatke koji se onda autentificiraju (provjera jedinstvenosti u bazi za registraciju ili provjera postojanja za login) | 
+| Parelelne aktivnosti | / |
+| Opis mogućih odstupanja (greške u sustavu) | / |
+| Završetak scenarija | Korisnik je prijavljen u sustav |
+<!-- slike -->
+
+</details>
 
 
 <!-- 3. -->
