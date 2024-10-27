@@ -47,7 +47,6 @@
 | Završetak scenarija | Zatražena pomoć spremljena je u bazu. Korisnik može pratiti status prijave |
 <!-- slike -->
 ![image](https://github.com/user-attachments/assets/368d7ba3-4100-4ce0-b4e2-92b39380728c)
-
 <br>
 ![image](https://github.com/user-attachments/assets/b4225f7f-b85f-4193-afcb-615f2946362d)
 
