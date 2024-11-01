@@ -1,8 +1,9 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 | Dodan ERDPlus diagram u dokumentaciju | Natali Žegarac | 31.10.2024 |
-|  0.3 | Dodana ERDPlus Relacijska Shema u dokumentaciju | Natali Žegarac | 01.11.2024 |    
+|  0.1.1 | Dodan ERDPlus diagram u dokumentaciju | Natali Žegarac | 31.10.2024 |
+|  0.1.2 | Dodana ERDPlus Relacijska Shema u dokumentaciju | Natali Žegarac | 01.11.2024 |
+| 0.1.3 | Dodani funkcionalni zahtjevi | I.P., E.V. | 02.11.2024 |    
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
