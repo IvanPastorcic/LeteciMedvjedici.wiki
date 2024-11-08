@@ -7,7 +7,8 @@
 | 0.1.4 | Popravak dijagrama i sheme baze | I.P. | 05.11.2024 |
 | 0.2 | Dopunjavanje opisa projektnog zadatka | I.P. | 7.11.2024 |
 | 0.2.1 | Dopunjavanje opisa projektnog zadatka | I.S. | 7.11.2024 |
-| 0.3 | Dovršen opis projektnog zadatka | I.P. | 8.11.2024 |    
+| 0.3 | Dovršen opis projektnog zadatka | I.P. | 8.11.2024 |
+| 0.3.1 | Dodan finalni dizajn bate podataka | I.P. | 8.11.2024 |    
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
