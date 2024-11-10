@@ -12,6 +12,7 @@
 | 0.3.2 | Dodan visokorazinski dijagram obrazaca uporabe | I.P. | 9.11.2024 |
 | 0.3.3 | Dodan NFZ za ograničenja na prijavu nepogoda | I.P. | 9.11.2024 |
 | 0.3.4 | Dodavanje literature za opis projekta | I.P | 10.11.2024 |
+| 0.3.5 | Dodavanje alata u literaturu | I.P. | 10.11.2024 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
