@@ -15,6 +15,7 @@
 | 0.3.5 | Dodavanje alata u literaturu                          | I.P.       | 10.11.2024 |
 | 0.3.6 | Dodavanje pristupa aplikaciji na početnu stranicu     | I.P.       | 10.11.2024 |
 | 0.3.7 | Dodavanje FZ za praćenje prijava                      | I.P.       | 10.11.2024 |
+| 0.3.8 | Dodavanje scenarija za registraciju korisnika         | I.P.       | 11.11.2024 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
