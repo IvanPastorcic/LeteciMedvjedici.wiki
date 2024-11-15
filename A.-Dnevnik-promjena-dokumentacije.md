@@ -16,8 +16,10 @@
 | 0.3.6  | Dodavanje pristupa aplikaciji na početnu stranicu     | I.P.       | 10.11.2024 |
 | 0.3.7  | Dodavanje FZ za praćenje prijava                      | I.P.       | 10.11.2024 |
 | 0.3.8  | Dodavanje scenarija za registraciju korisnika         | I.P.       | 11.11.2024 |
-| 0.3.9  | Dorađena arhitektura sustava                          | I.P.       | 14.11.2024 |
+| 0.3.9  | Dovršena arhitektura sustava                          | I.P.       | 14.11.2024 |
 | 0.3.10 | Dorađeni scenariji za zahtjeve                        | I.P.       | 15.11.2024 |
+| 0.4    | Dorađena specifikacija sustava                        | I.P., E.V., I.S., L.Z. | 15.11.2024 |
+| 1.0    | Verzija prve predaje                                  | I.P., E.V. | 15.11.2024 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
