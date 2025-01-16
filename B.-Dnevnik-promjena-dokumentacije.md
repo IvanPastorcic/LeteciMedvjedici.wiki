@@ -20,6 +20,7 @@
 | 0.3.10 | Dorađeni scenariji za zahtjeve                        | I.P.       | 15.11.2024 |
 | 0.4    | Dorađena specifikacija sustava                        | I.P., E.V., I.S., L.Z. | 15.11.2024 |
 | 1.0    | Verzija prve predaje                                  | I.P., E.V. | 15.11.2024 |
+| 1.0.1  | Ažurirana dokumentacija u skladu s primjerkom         | I.P.       | 16.1.2025. | 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
