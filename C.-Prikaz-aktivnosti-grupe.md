@@ -67,6 +67,14 @@
 >* Podjela poslova među članovima tima i dogovaranje rokova
 >* Rasprava i dogovor oko testiranja aplikacije
 
+10. sastanak
+* Datum: 16. siječnja 2025.
+* Prisustvovali: E. Vuran, I. Pastorčić, N. Žegarac, S. Rade
+* Teme sastanka:
+>* Prikaz rada članova
+>* Planovi za backend i dokumentaciju
+>* Daljnja raspodjela poslova za buduće tjedne
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
@@ -95,7 +103,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Sekvencijski dijagrami           |      |      |   1  |      |      |1.5   |      |
 | Opis ostalih zahtjeva            |      |2     |      |      |      |1     |      |
 | Arhitektura i dizajn sustava     |      |2     |      |      |      |      |      |
-| Dokumentacija - razno            |2     |32    |      |      |      |      |      |
+| Dokumentacija - razno            |2     |33    |      |      |      |      |      |
 | Baza podataka                    |      |10    |      |2     |17    |      |      |
 | Dijagram razreda                 |      |      |      |      |      |      |      |
 | Dijagram stanja                  |      |      |      |      |      |      |      |
@@ -113,7 +121,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
 | Izrada aplikacije backend        |20    |12    |      |      |18    |      |      |
 | Deployment                       | 5    |      |      |      |25    |      |      |
-| Sastanci                         |14    |13.5  |11.5  |10.5 |12     |11    |8.5   |
+| Sastanci                         |15    |14.5  |11.5  |11.5  |13    |11    |8.5   |
 
 
 # Dijagram pregleda promjena 
