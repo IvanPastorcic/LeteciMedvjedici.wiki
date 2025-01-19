@@ -26,6 +26,7 @@
 | 1.0.4  | Dodani FZ i dijagram komponenti                       | E.V.       | 19.1.2025. |
 | 1.0.5  | Dodani ostali dijagrami te alati                      | I.P.       | 19.1.2025. |
 | 1.0.6  | Ažuriran homePage                                     | I.P.       | 19.1.2025. |
+| 1.0.7  | Ispravljen visokorazinski dijagram                    | I.P.       | 19.1.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
