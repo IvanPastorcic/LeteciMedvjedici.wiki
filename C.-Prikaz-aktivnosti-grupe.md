@@ -115,7 +115,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Dnevnik sastajanja               |1.5   |      |      |      |      |      |      |
 | Zaključak i budući rad           |      |      |      |      |      |      |      |
 | Popis literature                 |      |2     |      |      |      |      |      |
-| Izrada aplikacije frontend       | 2    |      | 23.5 |5     |      | 14   |5     |
+| Izrada aplikacije frontend       | 2    |      | 21.5 |5     |      | 14   |5     |
 | Spajanje frontenda s backendom   | 32   |      |      |      |      |      |      |
 | Izrada prezentacije              |      |      |      |      |      |      |      |
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
