@@ -104,7 +104,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Opis ostalih zahtjeva            |      |2     |      |      |      |1     |      |
 | Arhitektura i dizajn sustava     |      |2     |      |      |      |      |      |
 | Dokumentacija - razno            |2     |46    |      |      |      |      |      |
-| Baza podataka                    |      |10    |      |2     |17    |      |      |
+| Baza podataka                    |      |10    |      |2     |18    |      |      |
 | Dijagram razreda                 |      |      |      |      |      |      |      |
 | Dijagram stanja                  |      |      |      |      |      |      |      |
 | Dijagram aktivnosti              |      |      |      |      |      |      |      |
@@ -119,7 +119,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Spajanje frontenda s backendom   | 32   |      |      |      |      |      |      |
 | Izrada prezentacije              |      |      |      |      |      |      |      |
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
-| Izrada aplikacije backend        |20    |12    |      |      |18    |      |      |
+| Izrada aplikacije backend        |20    |12    |      |      |23    |      |      |
 | Deployment                       | 5    |      |      |      |25    |      |      |
 | Sastanci                         |15    |14.5  |11.5  |11.5  |13    |11    |8.5   |
 
