@@ -120,7 +120,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Spajanje frontenda s backendom   | 35   |      |      |      |      |      |      |
 | Izrada prezentacije              |      |      |      |      |      |      |      |
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
-| Izrada aplikacije backend        |24    |12    |      |      |23    |      |      |
+| Izrada aplikacije backend        |25    |12    |      |      |23    |      |      |
 | Deployment                       | 5    |      |      |      |25    |      |      |
 | Sastanci                         |15    |14.5  |11.5  |11.5  |13    |11    |8.5   |
 
@@ -128,37 +128,44 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 # Dijagram pregleda promjena 
 
 Elma Vuran
+![VuranE's Commits(1)](https://github.com/user-attachments/assets/8e5c5999-a36f-4fff-8756-55389278ddfc)
 
-![VuranE's Commits](https://github.com/user-attachments/assets/b015eb77-89e7-4834-819d-f61178a76866)
+
 <br>
 Ivan Pastorčić
 
-![IvanPastorcic's Commits](https://github.com/user-attachments/assets/63e85f17-42f1-4753-ab07-07b8ba50ea99)
+![IvanPastorcic's Commits(1)](https://github.com/user-attachments/assets/8bf65618-35d1-4628-9420-75fcb7e9c388)
+
 <br>
 Natali Žegarac
 
-![natalizegarac's Commits](https://github.com/user-attachments/assets/d2e41c16-26b8-4509-b4af-6c3277c4b013)
+![natalizegarac's Commits(1)](https://github.com/user-attachments/assets/dbca83fb-e596-4d12-b735-467175fffc75)
+
 <br>
 Iva Sulić
 
-![ivasulic's Commits](https://github.com/user-attachments/assets/0cc14501-7d75-439a-974a-cbedfc0124cf)
+![ivasulic's Commits(1)](https://github.com/user-attachments/assets/3cb0f482-869f-441d-84a4-4e7ff0bfbd11)
+
 <br>
 Lana Zekušić
 
-![lzekusic's Commits](https://github.com/user-attachments/assets/50de07e0-0ffb-4a57-ba68-1042a6e2312c)
+![lzekusic's Commits(1)](https://github.com/user-attachments/assets/1b48649b-1f8c-4ea8-a8ff-7228e3c09bf9)
+
+
 <br>
 Silvija Rade
 
-![SilvijaRade's Commits](https://github.com/user-attachments/assets/94c49379-9419-4ba5-91cc-746bf2921345)
+![SilvijaRade's Commits(1)](https://github.com/user-attachments/assets/adb693df-ae55-47ef-ace2-87fc8e374bd5)
+
 <br>
 Krešimir Horvat
 
-![kresohorvat's Commits](https://github.com/user-attachments/assets/932023b4-01b2-4775-b89b-2aa9a356a461)
+![kresohorvat's Commits(1)](https://github.com/user-attachments/assets/a60b6c74-bf3d-4e34-9f5e-7772d8490e96)
 
 # Kjučni izazovi i rješenja
 
 * Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+* Opis izazova: kašnjenje u razvoju, pogrešna tehnička implementacija, nepoštivanje zadanih rokova
+* Rješenja: dodatni rad na projektu, proučavanje tehničke dokumentacije
 
 
