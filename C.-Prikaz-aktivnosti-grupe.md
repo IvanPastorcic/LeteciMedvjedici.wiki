@@ -76,10 +76,6 @@
 >* Daljnja raspodjela poslova za buduće tjedne
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
 
 | Tjedan | Aktivnost na projektu | Angažirani članovi |
 |-|--|--|
