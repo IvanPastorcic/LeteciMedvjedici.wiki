@@ -29,6 +29,6 @@
 | 1.0.7  | Ispravljen visokorazinski dijagram                    | I.P.       | 19.1.2025. |
 | 1.0.8  | Dorađen dijagram i relacijaska shema baze podataka    | N.Z        | 24.1.2025. |
 | 1.0.9  | Dorađen dijagram klasa                                | N.Z        | 24.1.2025. |
+| 1.1.1  | Neke finalne promjene                                 | I.P.       | 24.1.2025. |
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
