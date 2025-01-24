@@ -89,7 +89,8 @@
 | 6. | > backend modeli <br> > OAuth2.0 protokol i Google cloud <br> > dokumentacija <br> > rad na bazi podataka <br> > backend za Report <br> > AppUser backend | > I.P. <br> > E.V. <br> > I.P., I.S., S.R. <br> > I.P. <br> > N.Ž. <br> > E.V. |
 | 7. | > dokumentacija <br> > spajanje frontenda i backenda <br> > Homepage <br> > Report page | > I.P., I.S., L.Z., N.Ž., E.V. <br> > E.V. <br> > S.R. <br> > K.H., E.V. | 
 | 10. | > deployment <br> > ažuriranje baze podataka <br> > dodavanje potrebnih endpointa <br> > dodavanje OpenStreetMap API | > N.Ž. <br> > N.Ž. <br> > E.V. <br> > I.S. |
-| 11. | > HomePage (vlasti, admin, humanitarne), dodavanje potreba <br> > Deployment, baza podataka, rad sa geografskim koordinatama <br> > Dodavanje rola, spajanje frontenda i backenda <br> > Profile page, pojedinačni report i need <br> > Dodavanje humanitarne akcije i baratanje resursima | > L.Z. <br> > N.Ž. <br> > E.V. <br> > S.R. <br> > I.S. |    
+| 11. | > HomePage (vlasti, admin, humanitarne), dodavanje potreba <br> > Deployment, baza podataka, rad sa geografskim koordinatama <br> > Dodavanje rola, spajanje frontenda i backenda <br> > Profile page, pojedinačni report i need <br> > Dodavanje humanitarne akcije i baratanje resursima | > L.Z. <br> > N.Ž. <br> > E.V. <br> > S.R. <br> > I.S. |
+| 12. | > završni radovi na backendu <br> > dokumentacija <br> > završni radovi na frontendu | > N.Ž, E.V. <br> > I.P. <br> > L.Z., I.S., S.R., K.H. |      
 # Tablica aktivnosti
 
 Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da član tima nije bio uključen u zadatak
@@ -116,10 +117,10 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Zaključak i budući rad           |      |      |      |      |      |      |      |
 | Popis literature                 |      |2     |      |      |      |      |      |
 | Izrada aplikacije frontend       | 2    |      | 24.5 |5     |      | 14   |5     |
-| Spajanje frontenda s backendom   | 32   |      |      |      |      |      |      |
+| Spajanje frontenda s backendom   | 35   |      |      |      |      |      |      |
 | Izrada prezentacije              |      |      |      |      |      |      |      |
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
-| Izrada aplikacije backend        |20    |12    |      |      |23    |      |      |
+| Izrada aplikacije backend        |24    |12    |      |      |23    |      |      |
 | Deployment                       | 5    |      |      |      |25    |      |      |
 | Sastanci                         |15    |14.5  |11.5  |11.5  |13    |11    |8.5   |
 
