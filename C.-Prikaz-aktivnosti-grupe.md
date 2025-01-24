@@ -109,7 +109,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Dijagram razreda                 |      |      |      |      |      |      |      |
 | Dijagram stanja                  |      |      |      |      |      |      |      |
 | Dijagram aktivnosti              |      |      |      |      |      |      |      |
-| Dijagram komponenti              |      |      |      |      |      |      |      |
+| Dijagram komponenti              | 1    |      |      |      |      |      |      |
 | Ispitivanje programskog rješenja | 1    |      |      |      |      |      |      |
 | Dijagram razmještaja             |      |      |      |      |      |      |      |
 | Upute za puštanje u pogon        |      |      |      |      |      |      |      |
