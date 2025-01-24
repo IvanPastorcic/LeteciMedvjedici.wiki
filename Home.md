@@ -23,4 +23,4 @@ Izvorni kod se nalazi na [GitHub-u projekta](https://github.com/IvanPastorcic/Le
 
 Više informacija o projektu pogledajte na našem [Wiki-ju](https://github.com/IvanPastorcic/LeteciMedvjedici/wiki)
 
-Trenutna verzija aplikacije: **V1.0.0**
+Trenutna verzija aplikacije: **V2.0.0**
