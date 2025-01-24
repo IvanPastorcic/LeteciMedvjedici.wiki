@@ -104,7 +104,7 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Sekvencijski dijagrami           |      |      |   1  |      |      |1.5   |      |
 | Opis ostalih zahtjeva            |      |2     |      |      |      |1     |      |
 | Arhitektura i dizajn sustava     |      |2     |      |      |      |      |      |
-| Dokumentacija - razno            |2     |46    |      |      |      |      |      |
+| Dokumentacija - razno            |2     |55    |      |      |      |      |      |
 | Baza podataka                    |      |10    |      |2     |18    |      |      |
 | Dijagram razreda                 |      |      |      |      |      |      |      |
 | Dijagram stanja                  |      |      |      |      |      |      |      |
