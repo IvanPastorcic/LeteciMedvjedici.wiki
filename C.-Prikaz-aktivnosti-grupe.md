@@ -99,29 +99,21 @@ Broj u tablici predstavlja broj sati, ukoliko je ćelija prazna to znači da čl
 | Upravljanje projektom            |26    |2     |      |      |      |      |      |
 | Opis projektnog zadatka          |      |4     |      |      |      |3     |      |
 | Funkcionalni zahtjevi            |6     |9     |      |      |      |      |      |
-| Opis pojedinih obrazaca          |      |      |      |      |      |      |      |
 | Dijagram obrazaca                |2     |5     |  1.5 |      |      |2     |      |
 | Sekvencijski dijagrami           |      |      |   1  |      |      |1.5   |      |
 | Opis ostalih zahtjeva            |      |2     |      |      |      |1     |      |
 | Arhitektura i dizajn sustava     |      |2     |      |      |      |      |      |
-| Dokumentacija - razno            |2     |55    |      |      |      |      |      |
+| Dokumentacija - razno            |3     |55    |      |      |      |      |      |
 | Baza podataka                    |      |10    |      |2     |18    |      |      |
-| Dijagram razreda                 |      |      |      |      |      |      |      |
-| Dijagram stanja                  |      |      |      |      |      |      |      |
-| Dijagram aktivnosti              |      |      |      |      |      |      |      |
-| Dijagram komponenti              | 1    |      |      |      |      |      |      |
 | Ispitivanje programskog rješenja | 1    |      |      |      |      |      |      |
-| Dijagram razmještaja             |      |      |      |      |      |      |      |
-| Upute za puštanje u pogon        |      |      |      |      |      |      |      |
 | Dnevnik sastajanja               |1.5   |      |      |      |      |      |      |
-| Zaključak i budući rad           |      |      |      |      |      |      |      |
 | Popis literature                 |      |2     |      |      |      |      |      |
 | Izrada aplikacije frontend       | 2    |      | 24.5 |5     |      | 23   |5     |
 | Spajanje frontenda s backendom   | 35   |      |      |      |      |      |      |
-| Izrada prezentacije              |      |      |      |      |      |      |      |
+| Izrada prezentacije              |      |      |  2   |      |      |      |      |
 | Dizajn aplikacije                |      |      |  11  |      |      |      |      |
-| Izrada aplikacije backend        |25    |12    |      |      |23    |      |      |
-| Deployment                       | 5    |      |      |      |25    |      |      |
+| Izrada aplikacije backend        |25    |12    |      |      |25    |      |      |
+| Deployment                       | 5    |      |      |      |27    |      |      |
 | Sastanci                         |15    |14.5  |11.5  |11.5  |13    |11    |8.5   |
 
 
