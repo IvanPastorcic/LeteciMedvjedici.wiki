@@ -26,9 +26,11 @@
 | 1.0.4  | Dodani FZ i dijagram komponenti                       | E.V.       | 19.1.2025. |
 | 1.0.5  | Dodani ostali dijagrami te alati                      | I.P.       | 19.1.2025. |
 | 1.0.6  | Ažuriran homePage                                     | I.P.       | 19.1.2025. |
-| 1.0.7  | Ispravljen visokorazinski dijagram                    | I.P.       | 19.1.2025. |
+| 1.0.7  | Ispravljen visokorazinski dijagram i dijagram komponenti | I.P., E.V.       | 19.1.2025. |
 | 1.0.8  | Dorađen dijagram i relacijaska shema baze podataka    | N.Z        | 24.1.2025. |
 | 1.0.9  | Dorađen dijagram klasa                                | N.Z        | 24.1.2025. |
 | 1.1.1  | Neke finalne promjene                                 | I.P.       | 24.1.2025. |
+| 1.1.2  | Dodane upute za puštanje u pogon                      | E.V        | 24.1.2025. |
+| 2.0.0  | Verzija finalne predaje                               | I.P., E.V. | 24.1.2025. |
 
 
